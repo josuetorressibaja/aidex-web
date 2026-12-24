@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>AIdex</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AIdex ordena tu caja de Pokémon GO a partir de una grabación de pantalla y te dice cuáles conservar, revisar o transferir. En desarrollo.">
+<meta property="og:title" content="AIdex"><meta property="og:description" content="Graba tu caja y mira cuáles conservar, cuáles revisar y cuáles sobran.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="band">
+<nav><b>AIdex</b><a href="#prueba">Pruébalo</a><a href="#como">Cómo funciona</a><a href="#lectura">Qué tan bien lee</a></nav>
+<div class="hero"><div><h1>Graba tu caja y mira cuáles te sobran</h1>
+<p>AIdex ordena tus Pokémon de Pokémon GO por disfraz, fondo y color. De cada grupo te señala el mejor y te explica por qué los demás se pueden ir.</p>
+<p class="state"><b>Próximamente.</b> Está en desarrollo y todavía no se puede descargar.</p><a class="btn" href="#prueba">Probar las reglas</a></div>
+<svg id="pile" viewBox="0 0 560 470" role="img" aria-label="Una caja de la que se desbordan muchos personajes casi iguales, algunos con sombrero"></svg></div>
+</header>
+<main>
+<section id="prueba" class="band demo"><h2>Doce casi iguales, y solo algunos hacen falta</h2>
+<p>Cambia las reglas o toca un personaje para ponerle o quitarle la estrella. Son ejemplos inventados.</p>
+<fieldset id="rules"><legend>Nunca transferir</legend><label><input type="checkbox" id="r-star" checked>Favoritos</label><label><input type="checkbox" id="r-shiny" checked>Variocolores</label><label><input type="checkbox" id="r-scene" checked>Fondos especiales</label></fieldset>
+<div id="board" aria-live="polite"></div></section>
+<section id="como" class="band"><h2>Una grabación en vez de cien capturas</h2>
+<ol class="steps"><li><h3>Graba</h3><p>Abre la evaluación del primero en el juego, graba la pantalla y desliza de uno a otro.</p></li><li><h3>AIdex lee</h3><p>Separa cada Pokémon y saca PC, PS, IV, género, disfraz y fondo. Si los números no cuadran con la fórmula del juego, te avisa.</p></li><li><h3>Tú decides</h3><p>Revisas las dudas, ajustas las reglas y transfieres en el juego los que quieras.</p></li></ol></section>
+<section id="lectura" class="band read"><h2>137 de 142 capturas leídas, ninguna mal</h2>
+<p>PC, PS y especie, leídos en el propio aparato y con capturas que no se usaron para entrenar el lector. Las otras 5 quedaron sin leer porque no era seguro.</p>
+<div id="bars"></div>
+<p class="fine">Prueba del 24 de diciembre de 2026, con un solo teléfono y el juego en inglés. Los límites del lector se ajustaron con estas mismas capturas, así que en otros teléfonos el resultado puede ser menor.</p></section>
+<section class="band"><h2>Lo que conviene saber</h2><div class="faq">
+<div><h3>No entra a tu cuenta</h3><p>Solo usa las imágenes que tú subes. No pide tu contraseña ni toca el juego.</p></div>
+<div><h3>No transfiere por ti</h3><p>Te da la lista y el motivo. El último paso siempre es tuyo.</p></div>
+<div><h3>A veces pide ayuda</h3><p>El prototipo manda a un modelo de IA externo las imágenes de Pokémon nuevos, para leer lo que el lector propio aún no sabe.</p></div>
+<div><h3>Conoce pocas familias</h3><p>Por ahora, los iniciales y Pikachu. El lector propio cubre cinco especies.</p></div></div></section>
+</main>
+<footer class="band"><p><b>AIdex</b> es un proyecto de <a href="https://github.com/josuetorressibaja">Josue Torres Sibaja</a>.</p><p>Herramienta de fans, no oficial. No está afiliada a los dueños de Pokémon ni de Pokémon GO, ni cuenta con su respaldo. Los nombres pertenecen a sus dueños. Los personajes de esta página son originales.</p></footer>
+<script src="decide.js"></script><script src="bichos.js"></script><script src="page.js"></script>
+</body></html>
