@@ -1,36 +1,36 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><title>AIdex</title>
+<html lang="en"><head><meta charset="utf-8"><title>AIdex</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="AIdex ordena tu caja de Pokémon GO a partir de una grabación de pantalla y te dice cuáles conservar, revisar o transferir. En desarrollo.">
-<meta property="og:title" content="AIdex"><meta property="og:description" content="Graba tu caja y mira cuáles conservar, cuáles revisar y cuáles sobran.">
-<link rel="alternate" hreflang="es" href="https://josuetorressibaja.github.io/aidex-web/"><link rel="alternate" hreflang="en" href="https://josuetorressibaja.github.io/aidex-web/en/"><link rel="alternate" hreflang="x-default" href="https://josuetorressibaja.github.io/aidex-web/en/">
+<meta name="description" content="AIdex sorts your Pokémon GO storage from a screen recording and tells you which ones to keep, review or transfer. In development.">
+<meta property="og:title" content="AIdex"><meta property="og:description" content="Record your storage and see which ones to keep, review or let go.">
+<link rel="alternate" hreflang="es" href="https://josuetorressibaja.github.io/aidex-web/es/"><link rel="alternate" hreflang="en" href="https://josuetorressibaja.github.io/aidex-web/"><link rel="alternate" hreflang="x-default" href="https://josuetorressibaja.github.io/aidex-web/">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="style.css"></head><body>
 <header class="band">
-<nav><b>AIdex</b><a href="#prueba">Pruébalo</a><a href="#como">Cómo funciona</a><a href="#lectura">Qué tan bien lee</a><span class="lang"><b aria-current="true">ES</b><a href="en/" lang="en" hreflang="en" aria-label="English">EN</a></span></nav>
-<div class="hero"><div><h1>Graba tu caja y mira cuáles te sobran</h1>
-<p>AIdex ordena tus Pokémon de Pokémon GO por disfraz, fondo y color. De cada grupo te señala el mejor y te explica por qué los demás se pueden ir.</p>
-<p class="state"><b>Próximamente.</b> Está en desarrollo y todavía no se puede descargar.</p><a class="btn" href="#prueba">Probar las reglas</a></div>
-<svg id="pile" viewBox="0 0 560 470" role="img" aria-label="Una caja de la que se desbordan muchos personajes casi iguales, algunos con sombrero"></svg></div>
+<nav><b>AIdex</b><a href="#try">Try it</a><a href="#how">How it works</a><a href="#accuracy">Accuracy</a><span class="lang"><a href="es/" lang="es" hreflang="es" aria-label="Español">ES</a><b aria-current="true">EN</b></span></nav>
+<div class="hero"><div><h1>Record your storage and see which ones can go</h1>
+<p>AIdex groups your Pokémon GO Pokémon by costume, background and color. It points out the best in each group and explains why the rest can go.</p>
+<p class="state"><b>Coming soon.</b> It is in development and not available to download yet.</p><a class="btn" href="#try">Try the rules</a></div>
+<svg id="pile" viewBox="0 0 560 470" role="img" aria-label="A box overflowing with nearly identical characters, some wearing hats"></svg></div>
 </header>
 <main>
-<section id="prueba" class="band demo"><h2>Doce casi iguales, y solo algunos hacen falta</h2>
-<p>Cambia las reglas o toca un personaje para ponerle o quitarle la estrella. Son ejemplos inventados.</p>
-<fieldset id="rules"><legend>Nunca transferir</legend><label><input type="checkbox" id="r-star" checked>Favoritos</label><label><input type="checkbox" id="r-shiny" checked>Variocolores</label><label><input type="checkbox" id="r-scene" checked>Fondos especiales</label></fieldset>
+<section id="try" class="band demo"><h2>Twelve near-twins, and you only need some of them</h2>
+<p>Change the rules, or tap a character to add or remove its star. These are made-up examples.</p>
+<fieldset id="rules"><legend>Never transfer</legend><label><input type="checkbox" id="r-star" checked>Favorites</label><label><input type="checkbox" id="r-shiny" checked>Shinies</label><label><input type="checkbox" id="r-scene" checked>Special backgrounds</label></fieldset>
 <div id="board" aria-live="polite"></div></section>
-<section id="como" class="band"><h2>Una grabación en vez de cien capturas</h2>
-<ol class="steps"><li><h3>Graba</h3><p>Abre la evaluación del primero en el juego, graba la pantalla y desliza de uno a otro.</p></li><li><h3>AIdex lee</h3><p>Separa cada Pokémon y saca PC, PS, IV, género, disfraz y fondo. Si los números no cuadran con la fórmula del juego, te avisa.</p></li><li><h3>Tú decides</h3><p>Revisas las dudas, ajustas las reglas y transfieres en el juego los que quieras.</p></li></ol></section>
-<section id="lectura" class="band read"><h2>137 de 142 capturas leídas, ninguna mal</h2>
-<p>PC, PS y especie, leídos en el propio aparato y con capturas que no se usaron para entrenar el lector. Las otras 5 quedaron sin leer porque no era seguro.</p>
+<section id="how" class="band"><h2>One recording instead of a hundred screenshots</h2>
+<ol class="steps"><li><h3>Record</h3><p>Open the first one’s appraisal in the game, record your screen and swipe from one to the next.</p></li><li><h3>AIdex reads</h3><p>It separates each Pokémon and gets its CP, HP, IVs, gender, costume and background. If the numbers don’t fit the game’s formula, it tells you.</p></li><li><h3>You decide</h3><p>Check the uncertain ones, adjust the rules and transfer the ones you want in the game.</p></li></ol></section>
+<section id="accuracy" class="band read"><h2>137 of 142 screenshots read, none wrong</h2>
+<p>CP, HP and species, read on the device itself from screenshots not used to train the reader. The other 5 were left unread because it wasn’t sure.</p>
 <div id="bars"></div>
-<p class="fine">Prueba del 24 de diciembre de 2026, con un solo teléfono y el juego en inglés. Los límites del lector se ajustaron con estas mismas capturas, así que en otros teléfonos el resultado puede ser menor.</p></section>
-<section class="band"><h2>Lo que conviene saber</h2><div class="faq">
-<div><h3>No entra a tu cuenta</h3><p>Solo usa las imágenes que tú subes. No pide tu contraseña ni toca el juego.</p></div>
-<div><h3>No transfiere por ti</h3><p>Te da la lista y el motivo. El último paso siempre es tuyo.</p></div>
-<div><h3>A veces pide ayuda</h3><p>El prototipo manda a un modelo de IA externo las imágenes de Pokémon nuevos o con dudas, para leer lo que el lector propio aún no sabe.</p></div>
-<div><h3>Conoce pocas familias</h3><p>Por ahora, los iniciales y Pikachu. El lector propio cubre cinco especies.</p></div></div></section>
+<p class="fine">Tested on December 24, 2026, with a single phone and the game in English. The reader’s thresholds were tuned on these same screenshots, so results may be lower on other phones.</p></section>
+<section class="band"><h2>Good to know</h2><div class="faq">
+<div><h3>It never signs in to your account</h3><p>It only uses the images you upload. It doesn’t ask for your password or touch the game.</p></div>
+<div><h3>It doesn’t transfer for you</h3><p>You get the list and the reasons. The last step is always yours.</p></div>
+<div><h3>Sometimes it asks for help</h3><p>The prototype sends images of new or uncertain Pokémon to an external AI model, to read what its own reader can’t yet.</p></div>
+<div><h3>It knows only a few families</h3><p>For now, the starters and Pikachu. Its own reader covers five species.</p></div></div></section>
 </main>
-<footer class="band"><p><b>AIdex</b> es un proyecto de <a href="https://github.com/josuetorressibaja">Josue Torres Sibaja</a>.</p><p>Herramienta de fans, no oficial. No está afiliada a los dueños de Pokémon ni de Pokémon GO, ni cuenta con su respaldo. Los nombres pertenecen a sus dueños. Los personajes de esta página son originales.</p></footer>
+<footer class="band"><p><b>AIdex</b> is a project by <a href="https://github.com/josuetorressibaja">Josue Torres Sibaja</a>.</p><p>Unofficial fan-made tool. Not affiliated with or endorsed by the owners of Pokémon or Pokémon GO. Names belong to their owners. The characters on this page are original.</p></footer>
 <script src="texts.js"></script><script src="decide.js"></script><script src="bichos.js"></script><script src="page.js"></script>
 </body></html>

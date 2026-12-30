@@ -1,5 +1,5 @@
 {
-  const { bicho } = Bichos, $ = id => document.getElementById(id), T = TEXTS[document.documentElement.lang] || TEXTS.es;
+  const { bicho } = Bichos, $ = id => document.getElementById(id), T = TEXTS[document.documentElement.lang] || TEXTS.en;
   // La caja desbordada de la portada: x, y, tamaño, sombrero, variocolor.
   const pile = [[150, 70, 120], [300, 62, 118, 'copa'], [225, 5, 122, 'fiesta'], [70, 130, 128, 'bruja'], [375, 128, 126, '', 1], [180, 130, 138], [282, 136, 134, 'fiesta'], [30, 205, 130], [130, 208, 140, 'copa'], [238, 214, 140], [345, 210, 136, 'bruja'], [430, 222, 116]];
   $('pile').innerHTML = '<ellipse cx="285" cy="452" rx="262" ry="15" fill="var(--shade)"/><path fill="var(--boxin)" d="M40 270h490v60H40z"/>' + pile.map(([x, y, s, hat, shiny]) => `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${bicho({ hat, shiny })}</svg>`).join('')
