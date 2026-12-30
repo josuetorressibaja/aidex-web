@@ -2,12 +2,13 @@
 
 Explains what AIdex does and lets visitors try its rules on made-up examples. The app is in development and not available to download yet.
 
-- [Spanish](https://josuetorressibaja.github.io/aidex-web/)
-- [English](https://josuetorressibaja.github.io/aidex-web/en/)
+- [English](https://josuetorressibaja.github.io/aidex-web/)
+- [Spanish](https://josuetorressibaja.github.io/aidex-web/es/)
 
 ## Files
 
-- `index.html`, `en/index.html`: the content in each language. Both share the design and scripts.
+- `index.html`, `es/index.html`: the content in English and Spanish. Both share the design and scripts.
+- `en/index.html`: redirects the earlier English address to the main page.
 - `style.css`: responsive design with light and dark themes.
 - `texts.js`: demo texts in both languages.
 - `decide.js`: a short version of the keep, review and transfer rules.
