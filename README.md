@@ -1,12 +1,21 @@
-# AIdex, página de presentación
+# AIdex landing page
 
-Explica qué hace AIdex y deja probar sus reglas con ejemplos inventados. La aplicación está en desarrollo y todavía no se puede descargar.
+Explains what AIdex does and lets visitors try its rules on made-up examples. The app is in development and not available to download yet.
 
-- `index.html`, `style.css`: contenido y diseño.
-- `decide.js`: versión corta de las reglas para conservar, revisar o transferir. Se prueba con `node --test`.
-- `bichos.js`: personajes originales en SVG. La página no usa sprites, capturas ni arte del juego.
-- `page.js`: portada, demostración y barras de precisión.
+- [Spanish](https://josuetorressibaja.github.io/aidex-web/)
+- [English](https://josuetorressibaja.github.io/aidex-web/en/)
 
-No necesita compilación: basta con servir la carpeta.
+## Files
 
-Herramienta de fans, no oficial, sin relación con los dueños de Pokémon ni de Pokémon GO.
+- `index.html`, `en/index.html`: the content in each language. Both share the design and scripts.
+- `style.css`: responsive design with light and dark themes.
+- `texts.js`: demo texts in both languages.
+- `decide.js`: a short version of the keep, review and transfer rules.
+- `bichos.js`: original SVG characters. The page uses no sprites, screenshots or game art.
+- `page.js`: hero, interactive demo and accuracy bars.
+
+There is no build step: just serve the folder. When you change a text, change it in both languages.
+
+`node --test` checks the rules, that no demo text is missing in either language, and that both pages keep the same structure.
+
+Unofficial fan-made tool, not affiliated with the owners of Pokémon or Pokémon GO.
