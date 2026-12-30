@@ -8,7 +8,8 @@ test('cada motivo de las reglas tiene texto', () => {
   assert.deepEqual([...why].sort(), ['best', 'maybeShiny', 'only', 'perfect', 'repeated', 'scene', 'shiny', 'star']); for (const w of why) assert.ok(es[w] && en[w], w);
 });
 test('las dos páginas tienen la misma estructura', () => {
-  const tags = f => page(f).replace(/<span class="lang">.*?<\/span>/, '').match(/<\/?[a-z][a-z0-9]*/g); assert.deepEqual(tags('en/index.html'), tags('index.html'));
-  for (const f of ['index.html', 'en/index.html']) for (const [, id] of page(f).matchAll(/href="#([^"]+)"/g)) assert.ok(page(f).includes(`id="${id}"`), f + ' #' + id);
+  const tags = f => page(f).replace(/<span class="lang">.*?<\/span>/, '').match(/<\/?[a-z][a-z0-9]*/g); assert.deepEqual(tags('es/index.html'), tags('index.html'));
+  for (const f of ['index.html', 'es/index.html']) for (const [, id] of page(f).matchAll(/href="#([^"]+)"/g)) assert.ok(page(f).includes(`id="${id}"`), f + ' #' + id);
 });
-test('la página en inglés no tiene texto en español', () => assert.deepEqual(page('en/index.html').replace(/Español|Pokémon/g, '').match(/[áéíóúñ¿¡]|\b(de|los|que|para)\b/gi), null));
+test('la página en inglés no tiene texto en español', () => assert.deepEqual(page('index.html').replace(/Español|Pokémon/g, '').match(/[áéíóúñ¿¡]|\b(de|los|que|para)\b/gi), null));
+test('el enlace anterior /en/ lleva a la página principal', () => assert.match(page('en/index.html'), /http-equiv="refresh" content="0;url=\.\.\/"/));
