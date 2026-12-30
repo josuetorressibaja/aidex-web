@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>AIdex</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AIdex sorts your Pokémon GO storage from a screen recording and tells you which ones to keep, review or transfer. In development.">
+<meta property="og:title" content="AIdex"><meta property="og:description" content="Record your storage and see which ones to keep, review or let go.">
+<link rel="alternate" hreflang="es" href="https://josuetorressibaja.github.io/aidex-web/"><link rel="alternate" hreflang="en" href="https://josuetorressibaja.github.io/aidex-web/en/"><link rel="alternate" hreflang="x-default" href="https://josuetorressibaja.github.io/aidex-web/en/">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../style.css"></head><body>
+<header class="band">
+<nav><b>AIdex</b><a href="#try">Try it</a><a href="#how">How it works</a><a href="#accuracy">Accuracy</a><span class="lang"><a href="../" lang="es" hreflang="es" aria-label="Español">ES</a><b aria-current="true">EN</b></span></nav>
+<div class="hero"><div><h1>Record your storage and see which ones can go</h1>
+<p>AIdex groups your Pokémon GO Pokémon by costume, background and color. It points out the best in each group and explains why the rest can go.</p>
+<p class="state"><b>Coming soon.</b> It is in development and not available to download yet.</p><a class="btn" href="#try">Try the rules</a></div>
+<svg id="pile" viewBox="0 0 560 470" role="img" aria-label="A box overflowing with nearly identical characters, some wearing hats"></svg></div>
+</header>
+<main>
+<section id="try" class="band demo"><h2>Twelve near-twins, and you only need some of them</h2>
+<p>Change the rules, or tap a character to add or remove its star. These are made-up examples.</p>
+<fieldset id="rules"><legend>Never transfer</legend><label><input type="checkbox" id="r-star" checked>Favorites</label><label><input type="checkbox" id="r-shiny" checked>Shinies</label><label><input type="checkbox" id="r-scene" checked>Special backgrounds</label></fieldset>
+<div id="board" aria-live="polite"></div></section>
+<section id="how" class="band"><h2>One recording instead of a hundred screenshots</h2>
+<ol class="steps"><li><h3>Record</h3><p>Open the first one’s appraisal in the game, record your screen and swipe from one to the next.</p></li><li><h3>AIdex reads</h3><p>It separates each Pokémon and gets its CP, HP, IVs, gender, costume and background. If the numbers don’t fit the game’s formula, it tells you.</p></li><li><h3>You decide</h3><p>Check the uncertain ones, adjust the rules and transfer the ones you want in the game.</p></li></ol></section>
+<section id="accuracy" class="band read"><h2>137 of 142 screenshots read, none wrong</h2>
+<p>CP, HP and species, read on the device itself from screenshots not used to train the reader. The other 5 were left unread because it wasn’t sure.</p>
+<div id="bars"></div>
+<p class="fine">Tested on December 24, 2026, with a single phone and the game in English. The reader’s thresholds were tuned on these same screenshots, so results may be lower on other phones.</p></section>
+<section class="band"><h2>Good to know</h2><div class="faq">
+<div><h3>It never signs in to your account</h3><p>It only uses the images you upload. It doesn’t ask for your password or touch the game.</p></div>
+<div><h3>It doesn’t transfer for you</h3><p>You get the list and the reasons. The last step is always yours.</p></div>
+<div><h3>Sometimes it asks for help</h3><p>The prototype sends images of new or uncertain Pokémon to an external AI model, to read what its own reader can’t yet.</p></div>
+<div><h3>It knows only a few families</h3><p>For now, the starters and Pikachu. Its own reader covers five species.</p></div></div></section>
+</main>
+<footer class="band"><p><b>AIdex</b> is a project by <a href="https://github.com/josuetorressibaja">Josue Torres Sibaja</a>.</p><p>Unofficial fan-made tool. Not affiliated with or endorsed by the owners of Pokémon or Pokémon GO. Names belong to their owners. The characters on this page are original.</p></footer>
+<script src="../texts.js"></script><script src="../decide.js"></script><script src="../bichos.js"></script><script src="../page.js"></script>
+</body></html>
