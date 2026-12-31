@@ -6,7 +6,7 @@
     bruja: '<path d="M58 0Q40 8 34 30h34Q62 14 58 0z" fill="#35506b"/><path d="M34 24h33l1 7H33z" fill="#8ee0c0"/><ellipse cx="50" cy="32" rx="31" ry="6" fill="#35506b"/>'
   };
   function creature({ hat, shiny }) {
-    const [body, limbs, belly] = shiny ? ['#58b7d8', '#2f86ab', '#b5e6f5'] : ['#ffb02e', '#e8811a', '#ffe08a'];
+    const [body, limbs, belly] = shiny ? ['#2fb47c', '#1c7f56', '#c2f2d6'] : ['#ffe066', '#dba520', '#fff6cf'];
     return `<circle cx="28" cy="34" r="10" fill="${limbs}"/><circle cx="72" cy="34" r="10" fill="${limbs}"/><path d="M23 62 14 74M77 62l9 12" stroke="${limbs}" stroke-width="9" stroke-linecap="round"/><ellipse cx="37" cy="87" rx="10" ry="6.500" fill="${limbs}"/><ellipse cx="63" cy="87" rx="10" ry="6.500" fill="${limbs}"/><circle cx="50" cy="57" r="31" fill="${body}"/><ellipse cx="50" cy="78" rx="16" ry="9" fill="${belly}"/><ellipse cx="38" cy="51" rx="4" ry="5.500" fill="#1c1410"/><ellipse cx="62" cy="51" rx="4" ry="5.500" fill="#1c1410"/><circle cx="39.500" cy="49" r="1.500" fill="#fff"/><circle cx="63.500" cy="49" r="1.500" fill="#fff"/><path d="M47.500 55.500h5L50 58z" fill="#1c1410" stroke="#1c1410" stroke-width="2" stroke-linejoin="round"/><path d="M45 62q5 5 10 0" fill="none" stroke="#1c1410" stroke-width="2.500" stroke-linecap="round"/>${HATS[hat] || ''}`;
   }
   const api = { creature };
