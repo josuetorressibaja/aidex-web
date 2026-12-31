@@ -1,4 +1,4 @@
-// Textos de la demostración en cada idioma. La página elige según el atributo lang de <html>.
+// Demo texts in each language. The page picks one by the lang attribute of <html>.
 (function (root) {
   const TEXTS = {
     es: {
