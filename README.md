@@ -9,7 +9,7 @@ Explains what AIdex does and lets visitors try its rules on made-up examples. Th
 
 - `index.html`, `es/index.html`: the content in English and Spanish. Both share the design and scripts.
 - `en/index.html`: redirects the earlier English address to the main page.
-- `style.css`: responsive design with light and dark themes.
+- `style.css`: responsive design with light and dark themes, styled as a mint guide with storage boxes.
 - `texts.js`: demo texts in both languages.
 - `decide.js`: a short version of the keep, review and transfer rules.
 - `bichos.js`: original SVG characters. The page uses no sprites, screenshots or game art.
