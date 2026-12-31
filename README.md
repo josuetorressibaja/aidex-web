@@ -12,7 +12,7 @@ Explains what AIdex does and lets visitors try its rules on made-up examples. Th
 - `style.css`: responsive design with light and dark themes, styled as a mint guide with storage boxes.
 - `texts.js`: demo texts in both languages.
 - `decide.js`: a short version of the keep, review and transfer rules.
-- `bichos.js`: original SVG characters. The page uses no sprites, screenshots or game art.
+- `creatures.js`: original SVG characters. The page uses no sprites, screenshots or game art.
 - `page.js`: hero, interactive demo and accuracy bars.
 
 There is no build step: just serve the folder. When you change a text, change it in both languages.
